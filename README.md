@@ -9,3 +9,5 @@ Invite: https://wise.com/invite/dic/marck841
 Source: https://www.remitbonus.wiki/wise
 
 Illustrations are original SVGs; no external banner. Offers depend on eligibility.
+
+35 localized PNG banners and localized offer conditions. All files remain in the repository root.
