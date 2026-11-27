@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wise-transfer.github.io/referral/sitemap.xml

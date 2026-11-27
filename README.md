@@ -1,2 +1,11 @@
-# referral
-Wise Promo Code MARCK841 – Referral Code, Free First Transfer up to €500 or Free Wise Card. International money transfer discounts, invitation links, new customer offers and multilingual referral guides
+# Wise referral guide
+
+Independent multilingual guide. Upload all files to the repository root and enable GitHub Pages from main / root.
+
+https://wise-transfer.github.io/referral/
+
+Invite: https://wise.com/invite/dic/marck841
+
+Source: https://www.remitbonus.wiki/wise
+
+Illustrations are original SVGs; no external banner. Offers depend on eligibility.
